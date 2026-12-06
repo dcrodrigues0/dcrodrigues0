@@ -2,7 +2,7 @@
 # Hello
 
 ### I'm Daniel
-##### Currently working as a Java software developer.
+##### Currently working as a Software Engineer.
 ##### Feel free to contribute to my personal projects or teach me something
 
 
