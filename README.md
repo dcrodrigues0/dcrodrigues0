@@ -3,7 +3,7 @@
 
 ### I'm Daniel
 ##### Currently working as a Java software developer.
-##### Feel free to contribute to my personal projects or teach me something new
+##### Feel free to contribute to my personal projects or teach me something
 
 
 ![Gif aesthetic](https://media3.giphy.com/media/KCSJ0Nm8bc5owOdngX/giphy-downsized-large.gif)
